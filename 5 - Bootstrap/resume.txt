@@ -1,0 +1,21 @@
+Phasawut Pangsupha
+Software Tester | Front-End Developer | QA Automation
+
+Email: pswpsp29@gmail.com
+GitHub: github.com/Fiwwwww/PIM
+
+Summary
+A detail-oriented software tester and front-end developer focused on building reliable digital experiences, improving quality through automation, and creating polished web interfaces.
+
+Skills
+- Front-End: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, React
+- QA Automation: Robot Framework, Selenium
+- Database: MySQL
+- Tools: Git, GitHub, VS Code
+
+Experience
+- Software Tester and Front-End Developer
+- QA Automation and Web Development
+
+Education
+- Relevant study in software development and web technologies
