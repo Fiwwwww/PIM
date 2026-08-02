@@ -116,12 +116,12 @@
         }
 
         .photo-frame {
-            width: 340px;
+            width: 320px;
             max-width: 100%;
-            height: 380px;
+            height: 320px;
             object-fit: cover;
-            object-position: center top;
-            border-radius: 2rem;
+            object-position: top center;
+            border-radius: 50%;
             box-shadow: 0 35px 80px rgba(15, 23, 42, 0.18);
             border: 6px solid rgba(255, 255, 255, 0.75);
             animation: floatImage 5s ease-in-out infinite;
@@ -147,6 +147,13 @@
             transform: translateY(-3px);
         }
 
+        hr.section-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(37,99,235,0), rgba(37,99,235,0.35), rgba(37,99,235,0));
+            margin: 2.5rem 0;
+        }
+
         .navbar-custom {
             background: rgba(255, 255, 255, 0.70) !important;
             backdrop-filter: blur(16px);
@@ -161,6 +168,12 @@
         .footer-custom {
             background: transparent;
             color: var(--muted);
+        }
+
+        .section-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(37,99,235,0), rgba(37,99,235,0.35), rgba(37,99,235,0));
         }
 
         .info-pill, .status-pill {
@@ -386,11 +399,12 @@
             </div>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
                     <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
                     <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
             </div>
@@ -406,9 +420,12 @@
                             <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mb-3">
                                 <i class="bi bi-stars me-1"></i> Software Tester • QA Automation • Front-End Developer
                             </span>
-                            <h1 class="display-4 fw-bold mb-3">Hello, I’m Phasawut Pangsupha.</h1>
+                            <h1 class="display-4 fw-bold mb-3">Phasawut Pangsupha</h1>
+                            <p class="fs-5 mb-1" style="color: var(--muted);">Major: <em>Digital and Information Technology (DIT)</em></p>
+                            <p class="mb-2 text-muted">Faculty of Engineering and Technology</p>
+                            <p class="mb-4 text-muted">Institute: <a href="https://www.pim.ac.th" target="_blank" rel="noreferrer">Panyapiwat Institute of Management (PIM)</a></p>
                             <p class="lead mb-4" style="color: var(--muted);">
-                                I design and test web interfaces with a focus on reliability, scalable automation, and user-focused development for modern digital products.
+                                I am passionate about software testing, QA automation, and front-end web development. I enjoy building responsive web applications, writing clean and maintainable code, creating automated test scripts, and solving technical problems.
                             </p>
                             <div class="d-flex flex-wrap gap-2 mb-4">
                                 <a class="btn btn-primary px-4 py-2 btn-soft" href="#contact"><i class="bi bi-envelope me-2"></i>Contact</a>
@@ -417,7 +434,7 @@
                             <div class="d-flex flex-wrap gap-2 mb-4">
                                 <a class="btn btn-outline-secondary btn-sm btn-soft" href="https://github.com/Fiwwwww/PIM" target="_blank" rel="noreferrer"><i class="bi bi-github me-1"></i>GitHub</a>
                                 <a class="btn btn-outline-secondary btn-sm btn-soft" href="https://www.linkedin.com/in/phasawut" target="_blank" rel="noreferrer"><i class="bi bi-linkedin me-1"></i>LinkedIn</a>
-                                <a class="btn btn-outline-secondary btn-sm btn-soft" href="mailto:pswpsp29@gmail.com"><i class="bi bi-envelope me-1"></i>Email</a>
+                                <a class="btn btn-outline-secondary btn-sm btn-soft" href="#contact"><i class="bi bi-envelope me-1"></i>Email</a>
                             </div>
                             <div class="d-flex flex-wrap gap-2">
                                 <span class="status-pill"><i class="bi bi-bug text-primary"></i>Software Tester</span>
@@ -444,16 +461,18 @@
             </div>
         </section>
 
+        <hr class="section-divider">
+
         <section class="container py-2 py-md-4">
             <div id="about" class="section-card p-4 p-md-5 mb-4" data-aos="fade-up">
                 <h2 class="section-title">About Me</h2>
                 <div class="row align-items-center g-4 mt-3">
                     <div class="col-lg-7">
                         <p class="mb-3 fs-5" style="line-height: 1.85; color: var(--muted);">
-                            I am a quality-driven Software Tester and Front-End Developer focused on building intuitive web experiences while ensuring reliability through test automation.
+                            I am passionate about software testing, QA automation, and front-end web development. I enjoy building responsive web applications, writing clean and maintainable code, creating automated test scripts, and solving technical problems.
                         </p>
                         <p class="mb-0 fs-5" style="line-height: 1.85; color: var(--muted);">
-                            I solve software challenges by combining clear UI design, meticulous QA workflows, and automation practices that make products stronger from development to delivery.
+                            I continuously learn new technologies and strive to improve software quality while delivering excellent user experiences. I am currently seeking internship opportunities where I can apply my skills, gain real-world experience, and grow as a software engineer.
                         </p>
                     </div>
                     <div class="col-lg-5">
@@ -471,6 +490,8 @@
                 </div>
             </div>
 
+            <hr class="section-divider">
+
             <div id="skills" class="section-card p-4 p-md-5 mb-4" data-aos="fade-up">
                 <h2 class="section-title">Skills</h2>
                 <div class="row g-3 mt-3">
@@ -483,19 +504,21 @@
                                 <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">CSS3</span>
                                 <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Bootstrap 5</span>
                                 <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">JavaScript</span>
+                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">TypeScript</span>
                                 <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">React</span>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-6 col-lg-3">
                         <div class="skill-card">
-                            <h5 class="fw-semibold mb-3"><i class="bi bi-robot text-primary me-2"></i>QA Automation</h5>
-                            <p class="mb-3" style="color: var(--muted);">Automated test design and execution for reliable software delivery.</p>
+                            <h5 class="fw-semibold mb-3"><i class="bi bi-robot text-primary me-2"></i>Software Testing</h5>
+                            <p class="mb-3" style="color: var(--muted);">Automated and manual testing practices for reliable software quality.</p>
                             <div class="d-flex flex-wrap gap-2 mb-2">
                                 <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Robot Framework</span>
                                 <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Selenium</span>
-                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Test Planning</span>
-                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Regression</span>
+                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Manual Testing</span>
+                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">API Testing</span>
+                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Test Automation</span>
                             </div>
                         </div>
                     </div>
@@ -522,8 +545,21 @@
                             </div>
                         </div>
                     </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="skill-card">
+                            <h5 class="fw-semibold mb-3"><i class="bi bi-lightbulb text-primary me-2"></i>Other Skills</h5>
+                            <p class="mb-3" style="color: var(--muted);">Additional strengths that support growth, communication, and team success.</p>
+                            <div class="d-flex flex-wrap gap-2 mb-2">
+                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Responsive Web Design</span>
+                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Problem Solving</span>
+                                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Teamwork</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
+
+            <hr class="section-divider">
 
             <div id="experience" class="section-card p-4 p-md-5 mb-4" data-aos="fade-up">
                 <h2 class="section-title">Experience</h2>
@@ -554,6 +590,8 @@
                     </div>
                 </div>
             </div>
+
+            <hr class="section-divider">
 
             <div id="projects" class="section-card p-4 p-md-5 mb-4" data-aos="fade-up">
                 <h2 class="section-title">Featured Projects</h2>
@@ -614,32 +652,50 @@
                 </div>
             </div>
 
+            <hr class="section-divider">
             <div class="row g-4 mb-4">
-                <div id="education" class="col-lg-6" data-aos="fade-up">
-                    <div class="section-card p-4 p-md-5 h-100">
+                <div class="col-12">
+                    <div id="education" class="section-card p-4 p-md-5 h-100" data-aos="fade-up">
                         <h2 class="section-title">Education</h2>
-                        <div class="d-flex align-items-start gap-3 mt-3">
-                            <div class="rounded-circle bg-primary-subtle p-3"><i class="bi bi-mortarboard-fill text-primary fs-5"></i></div>
-                            <div>
-                                <h5 class="fw-semibold mb-1">Bachelor of Engineering (Computer Engineering)</h5>
-                                <p class="text-muted mb-1">Digital and Information Technology (DIT), Panyapiwat Institute of Management</p>
-                                <p class="mb-1" style="color: var(--muted);">Currently studying with emphasis on software testing, automation, and front-end systems.</p>
-                                <p class="mt-2 text-muted">2025 – Present</p>
+                        <div class="row g-4 mt-3">
+                            <div class="col-12">
+                                <div class="card bg-transparent border-0 shadow-sm h-100">
+                                    <div class="card-body p-4 bg-transparent rounded-4 border" style="border-color: var(--border);">
+                                        <div class="d-flex align-items-start gap-3 mb-3">
+                                            <div class="rounded-circle bg-primary-subtle p-3"><i class="bi bi-mortarboard-fill text-primary fs-5"></i></div>
+                                            <div>
+                                                <h5 class="fw-semibold mb-1">Bachelor of Engineering (Computer Engineering)</h5>
+                                                <p class="text-muted mb-1"><em>Digital and Information Technology (DIT)</em></p>
+                                                <p class="mb-1 text-muted">Faculty of Engineering and Technology</p>
+                                                <p class="mb-0 text-muted">Panyapiwat Institute of Management (<a href="https://www.pim.ac.th" target="_blank" rel="noreferrer">PIM</a>)</p>
+                                                <p class="mt-2 text-muted">2025 – Present</p>
+                                            </div>
+                                        </div>
+                                        <p class="mb-0" style="color: var(--muted);">Currently studying with a focus on software testing, QA automation, and front-end systems.</p>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="d-flex align-items-start gap-3 mt-4">
-                            <div class="rounded-circle bg-primary-subtle p-3"><i class="bi bi-building text-primary fs-5"></i></div>
-                            <div>
-                                <h5 class="fw-semibold mb-1">Higher Vocational Certificate</h5>
-                                <p class="text-muted mb-1">Computer Business, Pakdee College of Commerce and Technology Vocational College</p>
-                                <p class="mb-1" style="color: var(--muted);">Graduated with practical skills in business technology and systems support.</p>
-                                <p class="mt-2 text-muted">2025</p>
+                            <div class="col-12">
+                                <div class="card bg-transparent border-0 shadow-sm h-100">
+                                    <div class="card-body p-4 bg-transparent rounded-4 border" style="border-color: var(--border);">
+                                        <div class="d-flex align-items-start gap-3 mb-3">
+                                            <div class="rounded-circle bg-primary-subtle p-3"><i class="bi bi-building text-primary fs-5"></i></div>
+                                            <div>
+                                                <h5 class="fw-semibold mb-1">Higher Vocational Certificate (Diploma)</h5>
+                                                <p class="text-muted mb-1">Computer Business</p>
+                                                <p class="mb-0 text-muted">Pakdee College of Commerce and Technology Vocational College</p>
+                                                <p class="mt-2 text-muted">Graduated 2025</p>
+                                            </div>
+                                        </div>
+                                        <p class="mb-0" style="color: var(--muted);">Graduated with practical skills in business technology, system support, and collaboration.</p>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div id="certificates" class="col-lg-6" data-aos="fade-up">
-                    <div class="section-card p-4 p-md-5 h-100">
+                <div class="col-12">
+                    <div id="certificates" class="section-card p-4 p-md-5 h-100" data-aos="fade-up">
                         <h2 class="section-title">Certificates</h2>
                         <div class="row g-3 mt-2">
                             <div class="col-12">
@@ -660,16 +716,59 @@
                     </div>
                 </div>
             </div>
-
+            <hr class="section-divider">
             <div id="contact" class="section-card p-4 p-md-5" data-aos="fade-up">
                 <h2 class="section-title">Contact</h2>
                 <div class="row g-4 mt-3 align-items-start">
                     <div class="col-lg-5">
                         <div class="contact-details">
-                            <div class="d-flex align-items-center gap-2 mb-3"><i class="bi bi-envelope-fill text-primary"></i><strong>Email:</strong> pswpsp29@gmail.com</div>
-                            <div class="d-flex align-items-center gap-2 mb-3"><i class="bi bi-github text-primary"></i><strong>GitHub:</strong> github.com/Fiwwwww/PIM</div>
-                            <div class="d-flex align-items-center gap-2 mb-3"><i class="bi bi-linkedin text-primary"></i><strong>LinkedIn:</strong> linkedin.com/in/phasawut</div>
-                            <div class="d-flex align-items-center gap-2"><i class="bi bi-phone text-primary"></i><strong>Phone:</strong> +66 93 309 2455</div>
+                            <ol class="list-group list-group-numbered">
+                                <li class="list-group-item border-0 px-0 mb-3 p-0 bg-transparent">
+                                    <div class="d-flex align-items-start gap-3">
+                                        <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mt-1"><i class="bi bi-envelope-fill"></i></span>
+                                        <div>
+                                            <strong>Institutional Email</strong>
+                                            <p class="mb-0 text-muted">66xxxxxxx <i class="bi bi-at"></i> pim.ac.th</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="list-group-item border-0 px-0 mb-3 p-0 bg-transparent">
+                                    <div class="d-flex align-items-start gap-3">
+                                        <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mt-1"><i class="bi bi-telephone-fill"></i></span>
+                                        <div>
+                                            <strong>Phone Number</strong>
+                                            <p class="mb-0 text-muted">66-1234-5678</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="list-group-item border-0 px-0 mb-3 p-0 bg-transparent">
+                                    <div class="d-flex align-items-start gap-3">
+                                        <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mt-1"><i class="bi bi-geo-alt-fill"></i></span>
+                                        <div>
+                                            <strong>Address</strong>
+                                            <p class="mb-0 text-muted">123 Innovation Road, Bangkok, Thailand</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="list-group-item border-0 px-0 mb-3 p-0 bg-transparent">
+                                    <div class="d-flex align-items-start gap-3">
+                                        <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mt-1"><i class="bi bi-github"></i></span>
+                                        <div>
+                                            <strong>GitHub</strong>
+                                            <p class="mb-0 text-muted">github.com/Fiwwwww/PIM</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="list-group-item border-0 px-0 p-0 bg-transparent">
+                                    <div class="d-flex align-items-start gap-3">
+                                        <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mt-1"><i class="bi bi-linkedin"></i></span>
+                                        <div>
+                                            <strong>LinkedIn</strong>
+                                            <p class="mb-0 text-muted">linkedin.com/in/phasawut</p>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ol>
                         </div>
                     </div>
                     <div class="col-lg-7">
